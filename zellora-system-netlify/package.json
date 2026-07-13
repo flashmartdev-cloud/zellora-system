@@ -1,0 +1,19 @@
+{
+  "name": "zellora-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.2",
+    "vite": "^7.1.7"
+  },
+  "description": "Zellora inventory, sales and ledger system for Netlify and Supabase",
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
